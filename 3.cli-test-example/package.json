@@ -10,7 +10,7 @@
     "@angular/core": "5.0.0",
     "@angular/forms": "5.0.0",
     "@types/jasmine": "2.8.6",
-    "@angular/common": "5.0.0",
+    "@angular/common": "19.2.16",
     "@angular/router": "5.0.0",
     "@angular/compiler": "5.0.0",
     "@angular/platform-browser": "5.0.0",
