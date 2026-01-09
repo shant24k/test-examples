@@ -4,7 +4,7 @@
   "homepage": "https://stackblitz.com/edit/angular-ewypwf",
   "dependencies": {
     "@angular/animations": "^5.0.0",
-    "@angular/common": "6.0.0",
+    "@angular/common": "19.2.16",
     "@angular/compiler": "6.0.0",
     "@angular/core": "6.0.0",
     "@angular/forms": "6.0.0",
